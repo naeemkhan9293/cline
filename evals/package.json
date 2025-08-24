@@ -4,9 +4,9 @@
   "description": "Evaluation scripts and tools for Cline",
   "main": "cli/dist/index.js",
   "scripts": {
-    "build:cli": "cd cli && tsc",
-    "start:cli": "cd cli && node dist/index.js",
-    "dev:cli": "cd cli && ts-node src/index.ts",
+    "build:cli": "node init && cd cli && tsc",
+    "start:cli": "node init && cd cli && node dist/index.js",
+    "dev:cli": "node init && cd cli && ts-node src/index.ts",
     "diff-eval": "./diff-edits/run_and_open_dashboard.sh",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
